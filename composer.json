@@ -1,0 +1,41 @@
+{
+  "name": "georgehanson/laravel-saas",
+  "description": "A Laravel Package to help make building SaaS projects easier and quicker.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "George Hanson",
+      "email": "george@georgehanson.co.uk"
+    }
+  ],
+  "require": {
+    "illuminate/support": "^6.0",
+    "illuminate/database": "^6.0",
+    "doctrine/dbal": "^2.10",
+    "stripe/stripe-php": "^7.19"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^8.3",
+    "squizlabs/php_codesniffer": "^3.1",
+    "fzaninotto/faker": "^1.7",
+    "mockery/mockery": "^1.3",
+    "orchestra/testbench": "^4.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "GeorgeHanson\\SaaS\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "GeorgeHanson\\SaaS\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "GeorgeHanson\\SaaS\\LaravelSaaSServiceProvider"
+      ]
+    }
+  }
+}
